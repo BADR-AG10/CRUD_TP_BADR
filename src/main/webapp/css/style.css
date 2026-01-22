@@ -1,0 +1,69 @@
+/* Configuration du fond */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('../image/gg.png'); /* Notez le ../ pour remonter d'un dossier */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #f8f9fa;
+}
+
+/* Style de la carte (Glassmorphism) */
+.card-form {
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    color: #334155;
+    backdrop-filter: blur(5px);
+    overflow: hidden;
+}
+
+.card-header-custom {
+    padding: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+}
+
+/* Style des champs */
+.form-label-custom {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.input-custom {
+    border-radius: 10px;
+    padding: 10px 15px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+}
+
+.input-custom:focus {
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+    border-color: #4f46e5;
+    background-color: white;
+}
+
+/* Titre spécifique en rouge */
+.title-red {
+    color: #ff4d4d !important;
+}
+
+/* Boutons */
+.btn-submit {
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
